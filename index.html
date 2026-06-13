@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій перший сайт</title>
+    <link rel="stylesheet" href="site.css">
+    <link rel="shortcut icon" href="image/rose.png">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="bgvideo">
+            <video src="video/3654-173062443.mp4" autoplay muted loop></video>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Мій перший сайт</h1>
+                <p class="hero-sub">Ласкаво просимо!</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <button class="burger" id="burgerBtn" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-inner" id="navInner">
+            <h2>Навігація</h2>
+            <a href="#about-me" class="kk">Про мене</a>
+            <a href="#youtube" class="kk">Моє відео</a>
+            <a href="#wiki" class="kk">Вікі HTML</a>
+            <a href="#myaudio" class="kk">Червона калина</a>
+            <a href="#myvideo" class="kk">Відео</a>
+            <a href="#mycontacts" class="kk">Мої контакти</a>
+        </div>
+    </nav>
+
+    <!-- LAYOUT WRAPPER -->
+    <div class="layout">
+
+        <!-- ASIDE -->
+        <aside>
+            <h2>Мої роботи</h2>
+            <a href="base.html" target="_blank" class="kk">Кольори</a>
+            <a href="blocks.html" target="_blank" class="kk">Блоки</a>
+            <a href="gradient.html" target="_blank" class="kk">Градієнти</a>
+            <a href="image.html" target="_blank" class="kk">Зображення</a>
+            <a href="links.html" target="_blank" class="kk">Посилання</a>
+            <a href="simbols.html" target="_blank" class="kk">Символи</a>
+            <a href="Ukraine.html" target="_blank" class="kk">Таблиці</a>
+        </aside>
+
+        <!-- MAIN -->
+        <main>
+            <section id="about-me">
+                <h2>Про мене</h2>
+                <article>
+                    Мене звати Маргарита
+                </article>
+                <article>
+                    Мені 14 років
+                <article>
+                    Люблю музику, прогулянки та проводити час із близькими людьми.
+                </article>
+            </section>
+
+            <section id="youtube">
+                <h2>Моє відео</h2>
+                <div class="video-wrap">
+                    <iframe src="https://www.youtube.com/embed/1VCQDoYop64"
+                        title="Державний Гімн України"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                </div>
+            </section>
+
+            <section id="wiki">
+                <h2>Вікі HTML</h2>
+                <div class="iframe-wrap">
+                    <iframe src="https://uk.wikipedia.org/wiki/HTML" frameborder="0"></iframe>
+                </div>
+            </section>
+
+            <section id="myaudio">
+                <h2>Ой у лузі червона калина</h2>
+                <div class="audio-card">
+                    <figure>
+                        <figcaption>🌿 Ой у лузі червона калина — Bumboks</figcaption>
+                        <audio controls src="audio/bumboks-oy-u-luzi-chervona-kalina-(meloua.com).mp3"></audio>
+                        <a href="audio/bumboks-oy-u-luzi-chervona-kalina-(meloua.com).mp3" download class="kk dl-btn">⬇ Завантажити</a>
+                    </figure>
+                </div>
+            </section>
+
+            <section id="myvideo">
+                <h2>Відео</h2>
+                <div class="video-wrap">
+                    <video controls width="100%">
+                        <source src="video/138339-769163848.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </section>
+        </main>
+
+    </div><!-- /.layout -->
+
+    <!-- FOOTER -->
+    <footer>
+        <h2 id="mycontacts">Мої контакти</h2>
+        <h3>Як нас знайти</h3>
+        <div class="map-wrap">
+            <iframe src="https://maps.app.goo.gl/jvmzzKCqCu7mpGWd9" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('burgerBtn');
+        const nav = document.getElementById('navInner');
+        btn.addEventListener('click', () => {
+            nav.classList.toggle('open');
+            btn.classList.toggle('active');
+        });
+        // close nav on link click (mobile)
+        nav.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => {
+                nav.classList.remove('open');
+                btn.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
